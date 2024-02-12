@@ -19,6 +19,7 @@ Section - Container - Div - Content
 Css properties - parents 
 Classes automatically created on element edit (if different)
 Grid -> flex adapt. 
+Alt text to img: image settings icon
 
 **Element in div**: Cmd + drag and drop in div.  
 ### Form
@@ -30,6 +31,30 @@ Grid -> flex adapt.
 
 ### Export
 export code section <>
+
+### Interaction
+Can change on hover.. (selector).  
+Don't forget to add animation to hover.   
+Can add an animation from interactions.  
+**Page load animation**: Page trigger.  
+
+### Link
+Settings -> Link settings.  
+Can choose section: Click on section then add an id.  
+Mail: Can make subject and open mail app. 
+
+### SEO - opengraph
+Pages - Settings - SEO Settings/Open Graph Settings
+
+### Publish the site / Set default
+Project Settings - Publishing - Add a custom Domain.  
+Able to edit SEO settings from this point.  
+Click on make default if u want.  
+To publish: Publish - select sites - Publish to selected  
+
+### Certification
+
+
 
 ### Quick stack
 
