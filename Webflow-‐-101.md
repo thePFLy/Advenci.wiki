@@ -16,6 +16,9 @@ Help icon -> CSS preview
 ### Hero section
 **Assets**: Drag and drop images.  
 Section - Container - Div - Content
+Css properties - parents 
+Classes automatically created on element edit (if different)
+Grid -> flex adapt. 
 
 
 ### Quick stack
