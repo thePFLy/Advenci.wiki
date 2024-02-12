@@ -5,10 +5,10 @@
 3. Full controlle *Box can be changed (size, padding, margin etc..)*
 
 # HTML
---
+-- (basic, inspect)
 
-# CSS
---
+# CSS - Cascading style sheet
+-- (properties, Selectors, classes)
 
 # Webflow
 
