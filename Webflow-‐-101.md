@@ -12,9 +12,11 @@
 
 ## Webflow
 preview -> Play icon
+Help icon -> CSS preview
 ### Hero section
 **Assets**: Drag and drop images.  
 Section - Container - Div - Content
+
 
 ### Quick stack
 
