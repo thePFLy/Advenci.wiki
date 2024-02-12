@@ -20,6 +20,7 @@ Css properties - parents
 Classes automatically created on element edit (if different)
 Grid -> flex adapt. 
 
+**Element in div**: Cmd + drag and drop in div.  
 
 ### Quick stack
 
