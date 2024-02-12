@@ -13,8 +13,8 @@
 ## Webflow
 preview -> Play icon
 ### Hero section
-**Assets**: Drag and drop images
-Container - section - div - content
+**Assets**: Drag and drop images.  
+Section - Container - Div - Content
 
 ### Quick stack
 
