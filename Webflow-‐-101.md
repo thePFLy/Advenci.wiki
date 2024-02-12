@@ -52,9 +52,6 @@ Able to edit SEO settings from this point.
 Click on make default if u want.  
 To publish: Publish - select sites - Publish to selected  
 
-### Certification
-
-
 
 ### Quick stack
 
