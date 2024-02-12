@@ -4,13 +4,19 @@
 2. Boxes flow like a text docmuent
 3. Full controlle *Box can be changed (size, padding, margin etc..)*
 
-# HTML
+## HTML
 -- (basic, inspect)
 
-# CSS - Cascading style sheet
+## CSS - Cascading style sheet
 -- (properties, Selectors, classes)
 
-# Webflow
+## Webflow
+preview -> Play icon
+### Hero section
+**Assets**: Drag and drop images
+Container - section - div - content
+
+### Quick stack
 
 
 
