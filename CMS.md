@@ -56,6 +56,6 @@ Can paste any link to a Youtube video: select item video made
 ### Email Field
 Can be user in elements that accept links. Link settings - choose Get email from collection and seelct Email from the collection. Can add condition (e.g: If is the author has an email listed)
 #### Link Field
-Can be used 
+Can get url from Team members if set
 
 **Editor**: sites owners can change content and publish.  
