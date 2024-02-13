@@ -58,7 +58,10 @@ Can be user in elements that accept links. Link settings - choose Get email from
 #### Link Field
 Can get url from Team members if set
 #### Phone Field
-
+1. Select any element that lets you set a link
+2. Under the link settings, choose Phone Number
+3. Get the Phone number from the Phone field created
+Or can use any text element and bind it to the text from the Phone Field.
 #### Number Field 
 
 #### Date/Time Field
