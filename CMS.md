@@ -32,4 +32,23 @@ Made collection - Blog collection - we filled with content.
 **When we make a collection, a collection page is autmatically created**.
 Link theses collection page from elsewhere in our project.
 
+## Modify a collection 
+#### Collection settings
+Collection - settings 
+order our fields,...
+#### Individual items
+Select a specific item - modify - save
+#### Multiple item
+Select multiple item at once
+#### Import/export CMS content
+I need to change sth on collections. one by one is hard -> CSV. So we can export collection to CSV and open it. Export to CSV -> Import -> Updating. we can skip items
+#### CMS editor
+owner login (https://yourdomain/?edit) - access - can controll collaborators,
+Collaborators can access to collections, modify collection, create blog post (draft if wanted). 
+
+### CMS collection Fields
+#### Plain text field**: short-form text to use or style in a project. Not an HTML element just sample text 
+#### Rhich text field: For long form content. How do we have a rhich Text Element in our project to get the rhich text content from our collection ? Drag rhich Element and we get the rhich text content from our collection. 
+#### Image Field
+
 **Editor**: sites owners can change content and publish.  
