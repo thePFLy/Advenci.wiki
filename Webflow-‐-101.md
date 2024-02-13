@@ -54,6 +54,11 @@ To publish: Publish - select sites - Publish to selected
 
 
 ### Quick stack
+*Structure content in website*.  
+quick stack element. Preset of cells (div).  
+when use ? one dimensionnel layout.  
+Elements take next place.  
+**V Flex & H Flex**: vertical and horizontal box (for child elements)
 
 
 
