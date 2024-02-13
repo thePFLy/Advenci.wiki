@@ -61,17 +61,19 @@ Can get url from Team members if set
 1. Select any element that lets you set a link
 2. Under the link settings, choose Phone Number
 3. Get the Phone number from the Phone field created
+
 Or can use any text element and bind it to the text from the Phone Field.
 #### Number Field 
-
+when the input is meant to be a numeric value.
 #### Date/Time Field
-
+Specify dates and time on Fields. Can capture the date and time, use this content for display or filtering and sorting items in Collection lists
 #### Switch Field
 
 #### Option Field overview
-
+list predefined values to choose from.  
 #### Color Field
-
+Color for each collection (set with hex)
 #### Reference/multi-reference Field
-
+reference fields from items in another collection 
+Multi-reference Fields let us pick multiple items.
 **Editor**: sites owners can change content and publish.  
