@@ -13,3 +13,15 @@ Once you set an element to relative positioning, you can use values relative to 
 ### Fixed
 ### Sticky
 ### Float
+
+## Display settings
+Set in general on the parent element
+### Block 
+Elements sit next to each other on the same line (next line at the end)
+### Flexbox
+Justify and aliying content
+### Grid 
+Everything on the grod take automatically the next avilable place
+### Inline-Block
+An inline element does not start on a new line. (the element doesn't take place on the page [like 0% opacity])
+### None
