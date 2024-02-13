@@ -50,5 +50,12 @@ Collaborators can access to collections, modify collection, create blog post (dr
 #### Plain text field**: short-form text to use or style in a project. Not an HTML element just sample text 
 #### Rhich text field: For long form content. How do we have a rhich Text Element in our project to get the rhich text content from our collection ? Drag rhich Element and we get the rhich text content from our collection. 
 #### Image Field
+With this field, you can upload images from your computer and use them as dynamic items in your individual Collection item.
+#### Video Field
+Can paste any link to a Youtube video: select item video made
+### Email Field
+Can be user in elements that accept links. Link settings - choose Get email from collection and seelct Email from the collection. Can add condition (e.g: If is the author has an email listed)
+#### Link Field
+Can be used 
 
 **Editor**: sites owners can change content and publish.  
