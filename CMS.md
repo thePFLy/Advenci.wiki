@@ -77,3 +77,8 @@ Color for each collection (set with hex)
 reference fields from items in another collection 
 Multi-reference Fields let us pick multiple items.
 **Editor**: sites owners can change content and publish.  
+
+### Advanced Dynamic Content
+unique design for Collection 
+### Filter Collection lists
+Limit item on collection listt. Featured (on/off). 
