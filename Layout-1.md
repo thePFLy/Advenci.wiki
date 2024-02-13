@@ -25,3 +25,9 @@ Everything on the grod take automatically the next avilable place
 ### Inline-Block
 An inline element does not start on a new line. (the element doesn't take place on the page [like 0% opacity])
 ### None
+
+## Spacing
+### Padding
+Space inside
+### Margin
+Space outside
