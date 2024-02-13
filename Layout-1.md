@@ -1,5 +1,11 @@
-## Units
+## Size Units
 ![image](https://github.com/thePFLy/Advenci/assets/92318644/f71d97f2-6f60-45f4-9a1f-65fdb302a5b4)
+**Pixels**: default units. 
+**Pourcent**: use pourcentage of a space (section)
+**EMs**: Base on font size. Massive is many Em
+**Viewport base**: VH(view-height) VW(view-width). Just care about view dimention.
+**Fractionnal**: FR. Used in grid. 4columns = 4 * 1FR. (or 2FR 1FR 1FR etc..)
+### Mins & Maxs
 
 ## Position
 ### Static
