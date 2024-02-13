@@ -5,22 +5,11 @@
 ### Static
 default, will stick to the document flow. Appears in the order they stacked. The only reason to set an element to static is to remove positioning applied to it
 ### Relative
+Relatively positioned elements are positioned relative to their normal position — around themselves. Relatively positioned elements unlock placement options while their original placement is preserved for document flow. 
 
+
+Once you set an element to relative positioning, you can use values relative to this starting position for top, bottom, left, or right. You can also adjust its z-index-value.
 ### Absolute
 ### Fixed
 ### Sticky
 ### Float
-
-Collection list into a responsive grid
-Add collection item - add elements
-which statement about zindex is correct
-5. you can center an element inside its parent element
-6. Flex grow is applied to the flex child element not the parent?
-9. True/flase: Changes you make on larger breakpoints cascade
-11. What position property removes an element ?
-12. How would you keep an element's content
-14. With relative positioning
-16. In the webflow designer
-22. What property do you set on a section to hide text
-24. By default
-25. Which size units
