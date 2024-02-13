@@ -1,2 +1,2 @@
-[Webflow-101](https://github.com/thePFLy/Advenci/wiki/Webflow-%E2%80%90-101).  
-[Webflow-CMS](https://github.com/thePFLy/Advenci/wiki/CMS).  
+[Webflow-101](https://github.com/thePFLy/Advenci/wiki/Webflow-%E2%80%90-101)  
+[Webflow-CMS](https://github.com/thePFLy/Advenci/wiki/CMS)  
