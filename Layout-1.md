@@ -6,6 +6,8 @@
 **Viewport base**: VH(view-height) VW(view-width). Just care about view dimention.
 **Fractionnal**: FR. Used in grid. 4columns = 4 * 1FR. (or 2FR 1FR 1FR etc..)
 ### Mins & Maxs
+### Overflow 
+By default overflow is 
 
 ## Position
 ### Static
