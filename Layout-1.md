@@ -8,6 +8,8 @@
 ### Mins & Maxs
 ### Overflow 
 By default overflow is 
+### Object-fit
+Fit inside the parent element
 
 ## Position
 ### Static
