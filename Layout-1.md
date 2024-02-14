@@ -31,7 +31,7 @@ A sticky element toggles between relative and fixed, depending on the scroll pos
 ### Float
 Float an image to set the text float around image. IF elements are after the floated element
 ### Z-Index
-how elements are stacked
+how elements are stacked. Default z-index is 0
 static: on top
 relative: behind
 
