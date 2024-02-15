@@ -8,7 +8,7 @@
 [x] Enlever « Come & visit ou offices »   
 
 ## Blog
-[ ] Supprimer section « Browse by category.  
+[x] Supprimer section « Browse by category.  
 
 ## Services
 [ ] Rajouter service page ?   
