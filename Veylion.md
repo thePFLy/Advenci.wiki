@@ -5,7 +5,7 @@
 
 ## About
 [ ] Insérer espace grande image horizontale juste après « The values …Everything we do »   
-[ ] Enlever « Come & visit ou offices »   
+[x] Enlever « Come & visit ou offices »   
 
 ## Blog
 [ ] Supprimer section « Browse by category.  
