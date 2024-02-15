@@ -11,5 +11,5 @@
 [x] Supprimer section « Browse by category.  
 
 ## Services
-[ ] Rajouter service page  
+[x] Rajouter service page  
 [ ] Enlever « Cart »   
