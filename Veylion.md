@@ -1,6 +1,6 @@
 ## Home V3
 [ ] Get in touch -> Contact page v2.  
-[ ] Bandeau noir « Contact us today … » == Enlever les bords arrondis.  
+[x] Bandeau noir « Contact us today … » == Enlever les bords arrondis.  
 [ ] Menu bas == Tout passer en capitales   
 
 ## About
